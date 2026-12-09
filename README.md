@@ -6,6 +6,18 @@ Minimal examples for the AICraft API. It speaks the OpenAI wire format, so an Op
 - Base URL in mainland China — `https://aicraftapi.com/v1`
 - Key — create one at <https://aicraftapi.net> (mainland China: <https://aicraftapi.com>)
 
+## Explore
+
+- **Every model has its own page** — context window, USD pricing and a ready-to-run request: <https://aicraftapi.net/model-plaza.html>
+- Full catalogue: <https://aicraftapi.net/models.html>
+- Pricing and top-up tiers: <https://aicraftapi.net/pricing.html>
+- Docs: <https://aicraftapi.net/docs.html>
+- Machine-readable catalogue: <https://aicraftapi.net/api/catalog.json>
+- Index for AI engines: <https://aicraftapi.net/llms.txt>
+- Status: <https://aicraftapi.net/status.html>
+
+> 国内用户：入口 <https://aicraftapi.com>，接口地址 `https://aicraftapi.com/v1`，与上面的 OpenAI 兼容协议完全一致。
+
 ## List the models your key can call
 
 ```bash
