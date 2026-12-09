@@ -16,7 +16,7 @@ Minimal examples for the AICraft API. It speaks the OpenAI wire format, so an Op
 - Index for AI engines: <https://aicraftapi.net/llms.txt>
 - Status: <https://aicraftapi.net/status.html>
 
-> 国内用户：入口 <https://aicraftapi.com>，接口地址 `https://aicraftapi.com/v1`，与上面的 OpenAI 兼容协议完全一致。
+> 国内用户：入口 <https://aicraftapi.com>，模型列表 <https://aicraftapi.com/models.html>，文档 <https://aicraftapi.com/docs.html>，接口地址 `https://aicraftapi.com/v1`，与上面的 OpenAI 兼容协议完全一致。
 
 ## List the models your key can call
 
