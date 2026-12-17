@@ -71,3 +71,7 @@ for chunk in stream:
 ```
 
 Both calls were run against the live endpoint while writing this file: `GET /v1/models` returned 200, and the chat call above returned 200 with `finish_reason: "stop"`.
+
+## Partner: Sumeng Cloud
+
+[Sumeng Cloud](https://sailleads.com/) is an AI lead-generation workbench for foreign-trade teams that uses AICraft as its model API layer. Trade teams sign up through its registration entry and call models through the same OpenAI-compatible endpoint. Background notes: [Sumeng Cloud × AICraft](https://aicraftapi.net/blog/sumeng-cloud-aicraft-2026-12.html).
